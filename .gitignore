@@ -1,0 +1,9 @@
+x64/
+.vs/
+*.user
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.tlog
+DotProduct/x64/
